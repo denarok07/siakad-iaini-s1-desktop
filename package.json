@@ -1,0 +1,63 @@
+{
+  "name": "siakad-iaini-s1-desktop",
+  "version": "1.0.0",
+  "description": "Aplikasi Desktop Windows (.exe) Resmi Portal SIAKAD IAINI Program Sarjana (S1 - HKI, PBA, IAT, IHA, MPI & Kampus Ma'had)",
+  "main": "src/main.js",
+  "author": "Tata Usaha & Akademik \u2014 Institut Agama Islam Nurul Iman (IAINI) Parung Bogor",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "ac.id.iaini.siakad.desktop",
+    "productName": "SIAKAD IAINI S1",
+    "copyright": "Copyright \u00a9 2026 Institut Agama Islam Nurul Iman (IAINI)",
+    "asar": true,
+    "files": [
+      "src/**/*",
+      "config.json",
+      "build/icon.ico",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SIAKAD IAINI S1",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "SIAKAD-IAINI-S1-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "SIAKAD-IAINI-S1-Portable-${version}.${ext}"
+    }
+  }
+}

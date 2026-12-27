@@ -1,0 +1,9 @@
+{
+  "appTitle": "SIAKAD IAINI (Sarjana S1 & Kampus Ma'had) \u2014 IAI Nurul Iman",
+  "shortName": "SIAKAD IAINI S1",
+  "gasExecUrl": "https://script.google.com/macros/s/AKfycbzv8qn8639J3feHlPL9qI26uTlPIwhgBedaLxOQWhanLyGkh-n4_Yx3cejF8lTM8Gr5Hg/exec",
+  "campusWebsite": "https://iaini.ac.id",
+  "startFullscreenKiosk": false,
+  "enableIdleResetAnjungan": false,
+  "idleResetSeconds": 180
+}
